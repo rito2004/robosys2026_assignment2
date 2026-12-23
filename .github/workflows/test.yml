@@ -9,8 +9,6 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
-        with:
-          path: ros2_ws/src/dino_runner
 
       - name: build and test
         run: bash -xv ./test.bash

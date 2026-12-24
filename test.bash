@@ -10,9 +10,9 @@ cd "$dir/robosys2026_assignment2"
 source /opt/ros/jazzy/setup.bash
 
 python3 -c "import ast; ast.parse(open('cactus_throwing_gorilla').read())"
-python3 -c "import ast; ast.parse(open('plumber_dinosaur').read())"
+python3 -c "import ast; ast.parse(open('plumber_dinosaur').read()"
 
-timeout 10 python3 cactus_throwing_gorilla.py > /tmp/dino_runner.log 2>&1 &
+timeout 10 ./cactus_throwing_gorilla > /tmp/dino_runner.log 2>&1 &
 talker_pid=$!
 
 sleep 2

@@ -23,7 +23,7 @@
 ## 必要なソフトウェア
 - Python
 - ROS2
- - テスト環境:Jazzy
+  - テスト環境:Jazzy
 
 ## テスト環境
 - Ubuntu 24.04 LTS

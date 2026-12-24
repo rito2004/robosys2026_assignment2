@@ -40,7 +40,7 @@ class PlumberDinosaur(Node):
             obstacle['x'] -= 1
 
         self.obstacles = [
-            o for o in self.obstacle if o['x'] >= 0
+            o for o in self.obstacles if o['x'] >= 0
         ]
         player_y = self.ground_y - self.current_jump_height()
         for obstacle in self.obstacles:
@@ -56,7 +56,7 @@ class PlumberDinosaur(Node):
                 self.jump_index = -1
 
     def current_jump_height(self):
-        return self.jump_steps[self.jump_index] if self.jump_index >= 0 elese 0
+        return self.jump_steps[self.jump_index] if self.jump_index >= 0 else 0
 
     def jump(self):
         if self.jump_index == -1 and not self.game_over:
@@ -75,7 +75,7 @@ class PlumberDinosaur(Node):
             if 0 <= x < self.width:
                 for height in range(obstacle['height']):
                     screen[self.ground_y - height][x] = '#'
-        screen[self.ground_y - self.curent_jump_height()][self.player_x] = 'D'
+        screen[self.ground_y - self.current_jump_height()][self.player_x] = 'D'
         screen[6] = ['_']*self.width
         print('\033[2J\033[H' + '\n'.join(map(''.join, screen)))
         if self.game_over:
@@ -84,7 +84,7 @@ class PlumberDinosaur(Node):
             print('\nSPACE: Jump   Q: Quit')
 
     def read_key(self):
-        return sys.stdin.read(1) if select.select([sys.stdin],[],[],0)[0] elese None
+        return sys.stdin.read(1) if select.select([sys.stdin],[],[],0)[0] else None
 
 def main(args=None):
     rclpy.init(args=args)
@@ -93,7 +93,7 @@ def main(args=None):
     try:
         tty.setcbreak(sys.stdin.fileno())
         node.draw()
-        while rclpy.ok()
+        while rclpy.ok():
             key = node.read_key()
             if key == ' ':
                 node.jump()

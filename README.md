@@ -5,12 +5,19 @@
 
 ## 使用方法
 - リポジトリをダウンロード後、実行権限を付与します。その後ターミナルを2つ起動しそれぞれでROS2の環境を読み込みます。
+
  `source /opt/ros/jazzy/setup.bash`
+
  1つ目のターミナルでTalkerノードを実行します。
+
  `./cactus_throwing_gorilla.py`
+
  2つ目のターミナルでListenerノードを実行します。
+
  `./plumber_dinosaur.py`
+
 - ゲーム中は以下のキーで操作ができます
+
 　SPACE:ジャンプ,R:ゲームオーバー後のリスタート,Q:ゲーム終了
 
 ## 必要なソフトウェア

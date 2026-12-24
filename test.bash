@@ -8,6 +8,7 @@ dir=~
 cd "$dir/robosys2026_assignment2"
 
 source /opt/ros/jazzy/setup.bash
+chmod +x cactus_throwing_gorilla plumber_dinosaur
 
 python3 -c "import ast; ast.parse(open('cactus_throwing_gorilla').read())"
 python3 -c "import ast; ast.parse(open('plumber_dinosaur').read()"

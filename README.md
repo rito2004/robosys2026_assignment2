@@ -1,4 +1,4 @@
-# robosys2026_assignment2
+# dinosaur runner
 ![test](https://github.com/rito2004/robosys2026_assignment2/actions/workflows/test.yml/badge.svg)
 
 ターミナル上で遊ぶランゲームです。プレイヤーは右から流れてくるサボテンをジャンプでよけます。サボテンの種類や出現間隔はTalkerノードによってランダムに決定され、Listenerノードが受信した情報をもとにゲーム画面を更新します。

@@ -10,11 +10,11 @@
 
  1つ目のターミナルでTalkerノードを実行します。
 
- `./cactus_throwing_gorilla.py`
+ `./cactus_throwing_gorilla`
 
  2つ目のターミナルでListenerノードを実行します。
 
- `./plumber_dinosaur.py`
+ `./plumber_dinosaur`
 
 - ゲーム中は以下のキーで操作ができます
 
@@ -22,14 +22,14 @@
 
 ## ノード構成
 
-### cactus_throwing_gorilla.py（Talker）
+### cactus_throwing_gorilla（Talker）
 - サボテンの種類と出現間隔をランダムに決定します。
 - `/map_data` トピックにサボテンの情報を送信します。
 - メッセージ型：`std_msgs/msg/Int32`
   - `0`：小さいサボテン
   - `1`：大きいサボテン
 
-### plumber_dinosaur.py（Listener）
+### plumber_dinosaur（Listener）
 - `/map_data` トピックからサボテンの情報を受信します。
 - サボテンの移動、恐竜のジャンプ、衝突判定を管理します。
 - メッセージ型：`std_msgs/msg/Int32`

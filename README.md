@@ -20,6 +20,20 @@
 
 　SPACE:ジャンプ,R:ゲームオーバー後のリスタート,Q:ゲーム終了
 
+## ノード構成
+
+### cactus_throwing_gorilla.py（Talker）
+- サボテンの種類と出現間隔をランダムに決定します。
+- `/map_data` トピックにサボテンの情報を送信します。
+- メッセージ型：`std_msgs/msg/Int32`
+  - `0`：小さいサボテン
+  - `1`：大きいサボテン
+
+### plumber_dinosaur.py（Listener）
+- `/map_data` トピックからサボテンの情報を受信します。
+- サボテンの移動、恐竜のジャンプ、衝突判定を管理します。
+- メッセージ型：`std_msgs/msg/Int32`
+
 ## 必要なソフトウェア
 - Python
 - ROS2
